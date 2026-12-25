@@ -1,0 +1,117 @@
+.bannerh>div:first-of-type{
+    background-image: url(../img/download.svg);
+    height: 125px;
+    width: 300px;
+}
+:root{
+      --primarycolor: pink;
+      --secondcolor: rgba(99, 4, 4, 0.652);
+      --textcolor:rgba(169, 169, 169, 0.07);
+    
+}
+
+.bgim{
+    background-image: url(../img/bgis.png);
+    height: 100vh;
+    background-position: center;
+    object-fit: cover;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+
+}
+body{
+    background-color: pink;
+}
+.bannerh{
+    height: 130px;
+}
+.bannerh>div:nth-of-type(2)>a{
+    color: black;
+}
+h3{
+    color: var(--secondcolor);
+    font-size: 27px;
+}
+h1{
+    font-size: 65px;
+}
+@font-face{
+    font-family: ;
+    src: ;
+}
+.happin{
+    font-size: 90px;
+}
+.shop{
+    background-color: rgba(222, 60, 87, 0.57);
+    border: none;
+    border-radius: 20px;
+    width: 100px;
+    height: 40px;
+}
+.flower-img {
+  width: 220px;  
+  height: 220px;       
+  max-width: 30%;      
+  border-radius: 8px;  
+}
+.view{
+    background-color: rgba(222, 60, 87, 0.57);
+    border: none;
+    border-radius: 20px;
+    width: 100px;
+    height: 40px;
+}
+.view:hover{
+    color: seashell;
+}
+.learn{
+      background-color: rgba(81, 6, 19, 0.57);
+    border: none;
+    border-radius: 30px;
+    width: 110px;
+    height: 40px;
+}
+
+.overfoot{
+background-color: lightcoral;
+height: auto;
+}
+
+.overfoot>div:first-of-type>div>button:hover{
+color: seashell;
+}
+.overfoot>div:first-of-type>img{
+    width: 200px;
+    height: 150px;
+    border-radius: 8px;
+}
+
+.flora-footer {
+    background-color: #f8c5d3;
+    position: relative;
+}
+
+.flora-footer a {
+    color: #693c4b;
+    transition: 0.3s;
+}
+
+.flora-footer svg {
+    display: block;
+}
+
+.flora-footer a:hover {
+    color: #d94f80 !important;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column !important;
+        gap: 18px;
+    }
+}
